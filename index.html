@@ -153,6 +153,25 @@ function rebuildCooks() {
   if ([...cookFilter.options].some(o => o.value === prev)) cookFilter.value = prev;
 }
 
+async function loadDbJson() {
+  try {
+    const res = await fetch('./db.json', { cache: 'no-store' });
+    if (!res.ok) return;
+    const remote = await res.json();
+    if (Array.isArray(remote.dishes)) {
+      data = remote;
+      localStorage.setItem(DATA_KEY, JSON.stringify(data));
+      rebuildCooks();
+      render();
+    }
+  } catch (_) {
+    // если db.json нет или открыто через file:// — остаёмся на localStorage / DEFAULT_DATA
+  }
+}
+
+rebuildCooks();
+render();
+loadDbJson();
 function renderItem(it) {
   const isDone = checked.has(it.key);
   const badge =
