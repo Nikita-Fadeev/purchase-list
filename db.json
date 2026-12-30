@@ -1,0 +1,166 @@
+{
+  "currency": "AMD",
+  "dishes": [
+    {
+      "name": "Глинтвейн",
+      "category": "Must have / Напитки",
+      "cooks": ["KSEMARI"],
+      "ingredients": [
+        { "name": "Вино красное для глинтвейна (2 бут.)", "estimated_cost_amd": 5000 },
+        { "name": "Апельсины (2-3 шт.)", "estimated_cost_amd": 600 },
+        { "name": "Приправа для глинтвейна (1-2 пак.)", "estimated_cost_amd": 700 }
+      ],
+      "missing_ingredients": [],
+      "dish_total_amd": 6300
+    },
+    {
+      "name": "Крабовый салат",
+      "category": "Салаты",
+      "cooks": ["Erwin", "Nikita"],
+      "ingredients": [
+        { "name": "Крабовые палочки (400 г)", "estimated_cost_amd": 1800 },
+        { "name": "Кукуруза консервированная (1-2 банки)", "estimated_cost_amd": 900 },
+        { "name": "Яйца (4 шт.)", "estimated_cost_amd": 320 },
+        { "name": "Майонез сметанный (1 пачка)", "estimated_cost_amd": 800 }
+      ],
+      "missing_ingredients": [
+        { "name": "Огурец свежий (2 шт.)", "estimated_cost_amd": 400 },
+        { "name": "Рис (0.5 стакана, по желанию)", "estimated_cost_amd": 200 },
+        { "name": "Зеленый лук / укроп (1 пучок)", "estimated_cost_amd": 250 }
+      ],
+      "dish_total_amd": 4670
+    },
+    {
+      "name": "Оливье",
+      "category": "Салаты",
+      "cooks": ["Erwin"],
+      "ingredients": [
+        { "name": "Картофель (500 г)", "estimated_cost_amd": 160 },
+        { "name": "Яйца (5 шт.)", "estimated_cost_amd": 400 },
+        { "name": "Майонез сметанный (1 пачка)", "estimated_cost_amd": 800 }
+      ],
+      "missing_ingredients": [
+        { "name": "Вареная колбаса или куриное филе (400-500 г)", "estimated_cost_amd": 1800 },
+        { "name": "Зеленый горошек консервированный (1 банка)", "estimated_cost_amd": 600 },
+        { "name": "Огурцы маринованные/соленые или свежие (1 банка / 2-3 шт.)", "estimated_cost_amd": 900 },
+        { "name": "Морковь (2-3 шт.)", "estimated_cost_amd": 150 }
+      ],
+      "dish_total_amd": 4810
+    },
+    {
+      "name": "Салат из апельсинов, свеклы, китайской капусты с кешью",
+      "category": "Салаты",
+      "cooks": ["Fossa Esm"],
+      "ingredients": [
+        { "name": "Апельсины (2 шт.)", "estimated_cost_amd": 500 },
+        { "name": "Свекла (2-3 шт.)", "estimated_cost_amd": 150 },
+        { "name": "Китайская капуста (1 кочан ~1 кг)", "estimated_cost_amd": 650 },
+        { "name": "Кешью (100-150 г)", "estimated_cost_amd": 1200 }
+      ],
+      "missing_ingredients": [
+        { "name": "Заправка (оливковое/растительное масло, лимонный сок или бальзамик)", "estimated_cost_amd": 800 }
+      ],
+      "dish_total_amd": 3300
+    },
+    {
+      "name": "Бутерброды с маслом и красной рыбой",
+      "category": "Бутерброды",
+      "cooks": [],
+      "ingredients": [
+        { "name": "Хлеб (1 булка)", "estimated_cost_amd": 300 },
+        { "name": "Масло сливочное (0.5 пачки)", "estimated_cost_amd": 700 },
+        { "name": "Красная рыба (200-300 г)", "estimated_cost_amd": 3500 }
+      ],
+      "missing_ingredients": [
+        { "name": "Багет (по желанию)", "estimated_cost_amd": 400 }
+      ],
+      "dish_total_amd": 4900
+    },
+    {
+      "name": "Бутерброды с маслом и икрой",
+      "category": "Бутерброды",
+      "cooks": [],
+      "ingredients": [
+        { "name": "Хлеб (1 булка)", "estimated_cost_amd": 300 },
+        { "name": "Масло сливочное (0.5 пачки)", "estimated_cost_amd": 700 },
+        { "name": "Икра красная (1 банка 95-140 г)", "estimated_cost_amd": 6500 }
+      ],
+      "missing_ingredients": [
+        { "name": "Багет (по желанию)", "estimated_cost_amd": 400 }
+      ],
+      "dish_total_amd": 7900
+    },
+    {
+      "name": "Брускетты с майонезно-чесночным соусом",
+      "category": "Бутерброды",
+      "cooks": ["Erwin"],
+      "ingredients": [
+        { "name": "Майонез сметанный (0.5 пачки)", "estimated_cost_amd": 400 }
+      ],
+      "missing_ingredients": [
+        { "name": "Багет (1 шт.)", "estimated_cost_amd": 400 },
+        { "name": "Чеснок (1 головка)", "estimated_cost_amd": 200 }
+      ],
+      "dish_total_amd": 1000
+    },
+    {
+      "name": "Картофельное пюре + куриные ножки в соево-медовом соусе",
+      "category": "Основное",
+      "cooks": ["Erwin", "Nikita"],
+      "ingredients": [
+        { "name": "Картофель (2 кг)", "estimated_cost_amd": 630 },
+        { "name": "Масло сливочное (1 пачка)", "estimated_cost_amd": 1400 },
+        { "name": "Молоко (1 л)", "estimated_cost_amd": 650 },
+        { "name": "Куриные ножки (1.5-2 кг)", "estimated_cost_amd": 3200 },
+        { "name": "Приправа для курицы (1 пак.)", "estimated_cost_amd": 300 },
+        { "name": "Фольга (1 рулон)", "estimated_cost_amd": 900 }
+      ],
+      "missing_ingredients": [
+        { "name": "Соевый соус (маленькая бутылка)", "estimated_cost_amd": 900 },
+        { "name": "Мед (маленькая баночка)", "estimated_cost_amd": 1000 }
+      ],
+      "dish_total_amd": 8980
+    },
+    {
+      "name": "Тирамису",
+      "category": "Десерты",
+      "cooks": ["Nikita"],
+      "ingredients": [
+        { "name": "Печенье савоярди (300-400 г)", "estimated_cost_amd": 2200 },
+        { "name": "Маскарпоне (500 г)", "estimated_cost_amd": 4000 },
+        { "name": "Яйца (6 шт.)", "estimated_cost_amd": 480 },
+        { "name": "Кофе (в одноразовых пакетиках, 3-4 шт.)", "estimated_cost_amd": 400 },
+        { "name": "Сахар (1 пачка / ~150 г)", "estimated_cost_amd": 300 },
+        { "name": "Какао (в одноразовых пакетиках, 2-3 шт.)", "estimated_cost_amd": 400 },
+        { "name": "Коньяк (малый 0.2-0.25 л)", "estimated_cost_amd": 2500 }
+      ],
+      "missing_ingredients": [],
+      "recipe_url": "https://art-lunch.ru/recipe/tiramisu_foto/",
+      "dish_total_amd": 10280
+    }
+  ],
+  "by_cook": {
+    "Nikita": [
+      "Крабовый салат",
+      "Картофельное пюре + куриные ножки в соево-медовом соусе",
+      "Тирамису"
+    ],
+    "Erwin": [
+      "Крабовый салат",
+      "Оливье",
+      "Брускетты с майонезно-чесночным соусом",
+      "Картофельное пюре + куриные ножки в соево-медовом соусе"
+    ],
+    "KSEMARI": [
+      "Глинтвейн"
+    ],
+    "Fossa Esm": [
+      "Салат из апельсинов, свеклы, китайской капусты с кешью"
+    ],
+    "unassigned": [
+      "Бутерброды с маслом и красной рыбой",
+      "Бутерброды с маслом и икрой"
+    ]
+  },
+  "total_dishes_estimated_amd": 52140
+}
