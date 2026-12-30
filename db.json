@@ -2,6 +2,30 @@
   "currency": "AMD",
   "dishes": [
     {
+      "name": "Общие покупки (Must have)",
+      "category": "Напитки, закуски, фрукты",
+      "cooks": [],
+      "ingredients": [
+        { "name": "Пиво (3-4 банки/бутылки)", "estimated_cost_amd": 2400 },
+        { "name": "Кола обычная (2 бут. по 1.5-2 л)", "estimated_cost_amd": 1400 },
+        { "name": "Кола Зеро (1-2 бут. по 1.5-2 л)", "estimated_cost_amd": 1400 },
+        { "name": "Шампанское (2-3 бут.)", "estimated_cost_amd": 6500 },
+        { "name": "Сок (2 шт. по 1-2 л)", "estimated_cost_amd": 1600 },
+        { "name": "Торт (1 шт.)", "estimated_cost_amd": 4500 },
+        { "name": "Шоколадки (2-3 шт.)", "estimated_cost_amd": 1800 },
+        { "name": "Сыр твердый «Гауда» (300-400 г)", "estimated_cost_amd": 2200 },
+        { "name": "Колбаса копченая (1 батон ~300-400 г)", "estimated_cost_amd": 2200 },
+        { "name": "Бананы (1 связка ~1 кг)", "estimated_cost_amd": 700 },
+        { "name": "Мандарины (1-1.5 кг)", "estimated_cost_amd": 900 },
+        { "name": "Виноград (1 кг)", "estimated_cost_amd": 1000 },
+        { "name": "Оливки / маслины (по 1 банке)", "estimated_cost_amd": 1400 },
+        { "name": "Чипсы (2-3 пачки)", "estimated_cost_amd": 1800 },
+        { "name": "Ананасы консервированные (1 банка)", "estimated_cost_amd": 900 }
+      ],
+      "missing_ingredients": [],
+      "dish_total_amd": 30700
+    },
+    {
       "name": "Глинтвейн",
       "category": "Must have / Напитки",
       "cooks": ["KSEMARI"],
@@ -158,9 +182,12 @@
       "Салат из апельсинов, свеклы, китайской капусты с кешью"
     ],
     "unassigned": [
+      "Общие покупки (Must have)",
       "Бутерброды с маслом и красной рыбой",
       "Бутерброды с маслом и икрой"
     ]
   },
-  "total_dishes_estimated_amd": 52140
+  "total_dishes_estimated_amd": 52140,
+  "total_must_have_estimated_amd": 30700,
+  "grand_total_estimated_amd": 82840
 }
